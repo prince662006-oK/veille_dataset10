@@ -1,0 +1,89 @@
+/* Styles Généraux */
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    margin: 0; /* Important pour enlever les bords blancs */
+    background-color: rgb(248, 244, 244);
+}
+
+header {
+    text-align: center;
+    padding: 20px 0;
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Navigation */
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    gap: 30px;
+    height: 60px;
+    background-color: tomato;
+    align-items: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.active {
+    border-bottom: 2px solid white;
+    padding-bottom: 5px;
+}
+
+/* Contenu Principal */
+article {
+    padding: 20px 0;
+}
+
+section {
+    background-color: white;
+    width: 85%;
+    max-width: 1000px; /* Évite que ce soit trop large sur grand écran */
+    margin: 30px auto;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    overflow: hidden; /* Pour que l'image ne dépasse pas si besoin */
+}
+
+/* On regroupe les styles des 3 blocs */
+section div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px; /* Plus propre que le gap fixe */
+}
+
+section a {
+    font-size: 22px;
+    color: #333;
+    text-decoration: none;
+    flex: 1; /* Prend l'espace disponible */
+}
+
+section a:hover {
+    color: tomato;
+}
+
+section img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #f8f4f4; /* Petit contour pour le style */
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px 0;
+    background-color: tomato;
+    color: white;
+}

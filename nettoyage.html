@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="nettoyage.css">
+    <title>Le Nettoyage des données - Expertise DataSET</title>
+</head>
+<body>
+    <header>
+        <h1>Expertise DataSET</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="collecte.html">Collecte de données</a></li>
+            <li><a href="nettoyage.html" class="active">Nettoyage des données</a></li>
+            <li><a href="analyse.html">Analyse des données</a></li>
+        </ul>
+    </nav>
+    <main>
+        <article>
+            <div class="image">
+                </div>
+            <div class="text">
+                <h1><span>Titre:</span> Le Nettoyage des données (Data Cleaning)</h1>
+
+                <h1 id="titre">INTRODUCTION</h1>
+                <p>Le nettoyage des données, ou <strong>Data Wrangling</strong>, est l'étape la plus chronophage d'un projet de données. Elle consiste à transformer des données brutes souvent "sales" ou mal formatées en un dataset exploitable et fiable. C'est ici que l'on garantit la qualité de l'information.</p>
+
+                <h1 id="titre">1. TRAITEMENT DES ERREURS ET DOUBLONS</h1>
+                <p>La première mission est d'éliminer les <strong>doublons</strong> qui faussent les calculs. On corrige également les erreurs de saisie (ex: "Abidjan" vs "Abidjan ") et on gère les <strong>valeurs manquantes</strong> (NaN) soit en les supprimant, soit en les remplaçant par des valeurs statistiques cohérentes (moyenne, médiane).</p>
+
+                
+
+                <h1 id="titre">2. NORMALISATION ET FORMATAGE</h1>
+                <p>Pour qu'un ordinateur puisse analyser les données, elles doivent être <strong>standardisées</strong>. Cela inclut la mise au même format des dates (JJ/MM/AAAA), la conversion des unités de mesure et l'uniformisation de la casse (tout en majuscules ou minuscules). Cette étape rend le dataset homogène.</p>
+
+                <h1 id="titre">3. DÉTECTION DES VALEURS ABARRANTES</h1>
+                <p>Le nettoyage implique aussi de repérer les <strong>outliers</strong> (valeurs aberrantes). Par exemple, si une personne enregistre un âge de 250 ans dans un formulaire, cette donnée doit être identifiée comme une erreur car elle fausserait toute l'analyse statistique finale.</p>
+
+                <h1 id="titre">CONCLUSION</h1>
+                <p>Un bon nettoyage permet d'économiser du temps et d'éviter des conclusions erronées. C'est le passage obligé pour transformer une donnée brute en une mine d'or prête pour l'analyse et la visualisation.</p>
+            </div>
+        </article>
+    </main>
+     <footer>
+        <p>&copy; 2026 Expertise DataSET. Tous droits réservés.</p>
+    </footer>
+</body>
+</html>
